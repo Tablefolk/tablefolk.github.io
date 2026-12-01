@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /api/
+Disallow: /*?table=
+Disallow: /*?restore=
+Disallow: /*?view=move
+Disallow: /previous-player
+
+Sitemap: https://tablefolk.github.io/sitemap.xml
